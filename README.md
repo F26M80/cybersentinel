@@ -26,8 +26,6 @@ The system processes log data, identifies suspicious activity, enriches it with 
 
 ## 📷 Screenshots
 
-## 📷 Screenshots
-
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
