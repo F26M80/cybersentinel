@@ -26,7 +26,13 @@ The system processes log data, identifies suspicious activity, enriches it with 
 
 ## 📷 Screenshots
 
-(Add screenshots of dashboard + alerts here)
+## 📷 Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Telegram Alert
+![Alert](screenshots/alert.png)
 
 ## ▶️ How to Run
 
